@@ -1,0 +1,31 @@
+name: weather_app
+description: تطبيق طقس احترافي مع إدارة الحالة بـ Riverpod.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+
+  # HTTP
+  http: ^1.2.1
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Date formatting
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
